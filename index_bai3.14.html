@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Gửi Phản Hồi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>Gửi Phản Hồi</h1>
+        <form action="#" method="POST">
+            <!-- Đánh giá sao -->
+            <div class="rating-group">
+                <label for="rating">Đánh giá của bạn:</label>
+                <div class="stars">
+                    <input type="radio" id="star5" name="rating" value="5"><label for="star5">&#9733;</label>
+                    <input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
+                    <input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
+                    <input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
+                    <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
+                </div>
+            </div>
+
+            <!-- Phản hồi -->
+            <div class="input-group">
+                <label for="feedback">Phản hồi của bạn:</label>
+                <textarea id="feedback" name="feedback" rows="4" placeholder="Nhập ý kiến của bạn..."></textarea>
+            </div>
+
+            <!-- Email -->
+            <div class="input-group">
+                <label for="email">Email của bạn:</label>
+                <input type="email" id="email" name="email" required placeholder="Nhập email của bạn">
+            </div>
+
+            <button type="submit" class="submit-btn">Gửi Phản Hồi</button>
+        </form>
+    </div>
+</body>
+
+</html>
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .rating-group {
+            margin-bottom: 20px;
+        }
+        
+        .rating-group label {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .stars {
+            display: flex;
+            gap: 5px;
+        }
+        
+        input[type="radio"] {
+            display: none;
+        }
+        
+        label {
+            font-size: 2em;
+            color: #ccc;
+            cursor: pointer;
+        }
+        
+        input[type="radio"]:checked~label {
+            color: #ffb400;
+            /* Màu vàng khi đã chọn */
+        }
+        
+        textarea,
+        input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        textarea:focus,
+        input[type="email"]:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+            outline: none;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.1em;
+            color: white;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #45a049;
+        }

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <img src="https://s120-ava-talk.zadn.vn/9/e/2/1/3/120/0d41f4687f9857290a84beeabcd74c76.jpg" alt="Ảnh đại diện" class="avatar">
+            <h1>Xin chào! Tôi là Tran Minh Chau</h1>
+            <p>Lập trình viên Frontend, đam mê thiết kế giao diện đẹp và trải nghiệm người dùng tốt.</p>
+        </div>
+    </header>
+
+    <section class="projects">
+        <h2>Các Dự Án</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="img/DuAnWeb.jpg" alt="Dự án 1">
+                <div class="project-info">
+                    <h3>Dự án Web 1</h3>
+                    <p>Mô tả về dự án web này. Đây là một dự án xây dựng website với HTML, CSS, và JavaScript.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="img/DuAnWeb2.jpg" alt="Dự án 2">
+                <div class="project-info">
+                    <h3>Dự án Web 2</h3>
+                    <p>Mô tả về dự án web thứ hai, với tính năng tương tác động và responsive.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="img/DuAnWeb3.jpg" alt="Dự án 3">
+                <div class="project-info">
+                    <h3>Dự án Web 3</h3>
+                    <p>Mô tả về một dự án lớn mà tôi đã thực hiện, sử dụng ReactJS và Node.js.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            text-align: center;
+        }
+        
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #333;
+            margin-bottom: 20px;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            color: #555;
+        }
+        
+        .projects {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .projects h2 {
+            font-size: 2em;
+            margin-bottom: 30px;
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        
+        .project-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        
+        .project-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .project-info h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        
+        .project-info p {
+            font-size: 1em;
+            color: #777;
+        }

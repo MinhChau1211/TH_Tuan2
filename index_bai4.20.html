@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV - [Tên của bạn]</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cv-wrapper">
+    <!-- Left column (sidebar) -->
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="img/AnhDaiDien.jpg" alt="Avatar" class="avatar">
+        <h1 class="name">Trần Minh Châu</h1>
+        <p class="role">Front-end Developer</p>
+      </div>
+
+      <section class="contact card">
+        <h3>Liên hệ</h3>
+        <p>📍 Tp.HCM, Việt Nam</p>
+        <p>✉️ email@example.com</p>
+        <p>📞 0347172204</p>
+        <p>🌐 https://github.com/MinhChau1211</p>
+      </section>
+
+      <section class="skills card">
+        <h3>Kỹ năng</h3>
+        <ul>
+          <li>HTML &amp; CSS (Flexbox, Grid)</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React.js / Vue.js</li>
+          <li>Responsive Design</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </section>
+
+      <section class="languages card">
+        <h3>Ngôn ngữ</h3>
+        <ul>
+          <li>Tiếng Việt (Bản ngữ)</li>
+          <li>Tiếng Anh (Intermediate)</li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Right column (main) -->
+    <main class="main">
+      <section class="summary card blue">
+        <h2>Tóm tắt</h2>
+        <p>
+          Tôi là Front-end Developer với hơn 3 năm kinh nghiệm xây dựng giao diện web
+          responsive, tối ưu UI/UX và triển khai các dự án từ mockup đến sản phẩm hoàn chỉnh.
+          Thích làm việc theo nhóm, liên tục học hỏi công nghệ mới.
+        </p>
+      </section>
+
+      <section class="experience card">
+        <h2>Kinh nghiệm làm việc</h2>
+
+        <div class="job">
+          <h3>Front-end Developer — Công ty ABC</h3>
+          <p class="meta">06/2022 — Hiện tại</p>
+          <ul>
+            <li>Phát triển SPA bằng React + Redux, tối ưu performance.</li>
+            <li>Thiết kế layout responsive, phối hợp cùng designer để cải thiện UX.</li>
+            <li>Viết unit test và tham gia code review.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Web Developer — Công ty XYZ</h3>
+          <p class="meta">01/2021 — 05/2022</p>
+          <ul>
+            <li>Xây dựng landing page, tối ưu SEO on-page và tốc độ tải.</li>
+            <li>Tự động hóa workflow bằng Gulp / npm scripts.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="education card blue">
+        <h2>Học vấn</h2>
+        <div class="school">
+          <h3>Đại học Khoa học và Công nghệ</h3>
+          <p class="meta">2017 — 2021 — Cử nhân Công nghệ Thông tin</p>
+          <p>GPA: 3.4/4.0 — Tham gia CLB lập trình, dự án sinh viên.</p>
+        </div>
+      </section>
+
+      <section class="projects card">
+        <h2>Dự án tiêu biểu</h2>
+        <ul>
+          <li><strong>Project A</strong> — Trang thương mại điện tử (React, Tailwind). Xử lý thanh toán, quản lý giỏ hàng.</li>
+          <li><strong>Project B</strong> — Ứng dụng quản lý công việc (Vue, Firebase).</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+<head>
+    <style>
+        /* Reset & fonts */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #f3f6f9;
+  color: #213547;
+  line-height: 1.5;
+  padding: 32px;
+}
+
+/* Layout wrapper */
+.cv-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+}
+
+/* Sidebar (left) */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+}
+
+/* Main column */
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Generic card */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(34,49,60,0.06);
+}
+
+/* Blue-styled sections (tô màu từng phần) */
+.blue {
+  background: linear-gradient(180deg, #eaf4ff 0%, #ffffff 100%);
+  border-left: 6px solid #2d9cdb;
+}
+
+/* Sidebar profile */
+.profile {
+  text-align: center;
+  padding: 18px 12px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  box-shadow: 0 6px 18px rgba(45,156,219,0.15);
+  margin: 0 auto 12px;
+}
+
+.name {
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: #132534;
+}
+
+.role {
+  font-size: 14px;
+  color: #4b666f;
+}
+
+/* Headings */
+h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #153040;
+}
+
+/* Small headings inside cards */
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #1e5066;
+}
+
+/* Contact and lists */
+.contact p, .languages ul, .skills ul, .projects ul {
+  font-size: 14px;
+  color: #324a54;
+  margin-bottom: 6px;
+}
+
+.skills ul, .languages ul, .projects ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills li, .languages li, .projects li {
+  margin-bottom: 8px;
+  padding-left: 6px;
+  position: relative;
+}
+
+/* small bullet */
+.skills li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: #2d9cdb;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 9px;
+}
+
+/* Experience / jobs */
+.job {
+  margin-bottom: 12px;
+}
+
+.job h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #6b7f86;
+  margin-bottom: 6px;
+}
+
+/* Education */
+.school p { font-size: 14px; color: #435a63; }
+
+/* Responsive: stack columns for narrow screens */
+@media (max-width: 880px) {
+  .cv-wrapper {
+    grid-template-columns: 1fr;
+    padding: 0 12px;
+  }
+
+  .sidebar {
+    order: 2; /* move sidebar below if desired; change to 0 to keep on top */
+  }
+
+  .main {
+    order: 1;
+  }
+
+  .avatar { width: 88px; height: 88px; }
+}
+
+/* Print-friendly */
+@media print {
+  body { background: white; color: black; padding: 0; }
+  .cv-wrapper { max-width: 100%; grid-template-columns: 1fr; gap: 0; }
+  .card { box-shadow: none; border-radius: 0; }
+  .avatar { border: none; box-shadow: none; }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thời Khóa Biểu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📅 Thời Khóa Biểu</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tiết</th>
+                    <th>Thứ 2</th>
+                    <th>Thứ 3</th>
+                    <th>Thứ 4</th>
+                    <th>Thứ 5</th>
+                    <th>Thứ 6</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Toán</td>
+                    <td>Văn</td>
+                    <td>Tiếng Anh</td>
+                    <td>Hóa</td>
+                    <td>Sinh</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Tin</td>
+                    <td>Toán</td>
+                    <td>Văn</td>
+                    <td>Lý</td>
+                    <td>Thể dục</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Sử</td>
+                    <td>Địa</td>
+                    <td>GDCD</td>
+                    <td>Tiếng Anh</td>
+                    <td>Toán</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>
+
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            margin: 0;
+        }
+        
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        table,
+        th,
+        td {
+            border: 1px solid #ccc;
+        }
+        
+        th,
+        td {
+            padding: 12px;
+            text-align: center;
+        }
+        /* Tô màu hàng chẵn/lẻ */
+        
+        tbody tr:nth-child(odd) {
+            background-color: #f9f9f9;
+        }
+        
+        tbody tr:nth-child(even) {
+            background-color: #e0f7fa;
+        }

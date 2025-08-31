@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Môn Học Yêu Thích</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📚 Môn Học Yêu Thích</h1>
+        <ul class="subject-list">
+            <li>Toán học</li>
+            <li>Tin học</li>
+            <li>Văn học</li>
+            <li>Tiếng Anh</li>
+            <li>Lịch sử</li>
+        </ul>
+    </div>
+</body>
+
+</html>
+
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            margin: 0;
+        }
+        
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        
+        .subject-list {
+            list-style-type: none;
+            /* Bỏ dấu chấm mặc định */
+            padding: 0;
+            margin-top: 20px;
+        }
+        
+        .subject-list li {
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        /* Tô màu xen kẽ dòng chẵn/lẻ */
+        
+        .subject-list li:nth-child(odd) {
+            background-color: #e0f7fa;
+        }
+        
+        .subject-list li:nth-child(even) {
+            background-color: #fce4ec;
+        }
+        /* Hover đổi màu */
+        
+        .subject-list li:hover {
+            background-color: #c8e6c9;
+            cursor: pointer;
+        }

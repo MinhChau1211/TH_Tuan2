@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Đặt Bàn Quán Ăn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>Đặt Bàn Quán Ăn</h1>
+        <form action="#" method="POST">
+            <!-- Ngày và Giờ -->
+            <div class="input-group">
+                <label for="datetime">Chọn ngày và giờ</label>
+                <input type="datetime-local" id="datetime" name="datetime" required>
+            </div>
+
+            <!-- Số người -->
+            <div class="input-group">
+                <label for="people">Số người</label>
+                <input type="number" id="people" name="people" min="1" required>
+            </div>
+
+            <!-- Yêu cầu đặc biệt -->
+            <div class="input-group">
+                <label for="special-request">Yêu cầu đặc biệt</label>
+                <textarea id="special-request" name="special-request" rows="4" placeholder="Nhập yêu cầu của bạn (nếu có)"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Đặt Bàn</button>
+        </form>
+    </div>
+</body>
+
+</html>
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .input-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        input[type="number"],
+        input[type="datetime-local"] {
+            background-color: #f9f9f9;
+        }
+        
+        input:focus,
+        textarea:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+            outline: none;
+        }
+        
+        textarea {
+            resize: vertical;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.1em;
+            color: white;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #45a049;
+        }

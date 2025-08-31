@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Khảo Sát Ý Kiến</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="survey-container">
+        <h1>Khảo Sát Ý Kiến</h1>
+        <form action="#" method="POST">
+            <!-- Câu hỏi 1: Radio -->
+            <div class="question-group">
+                <label for="satisfaction">Bạn hài lòng với sản phẩm này như thế nào?</label>
+                <div class="options">
+                    <input type="radio" id="very-satisfied" name="satisfaction" value="very-satisfied" required>
+                    <label for="very-satisfied">Rất hài lòng</label>
+
+                    <input type="radio" id="satisfied" name="satisfaction" value="satisfied">
+                    <label for="satisfied">Hài lòng</label>
+
+                    <input type="radio" id="neutral" name="satisfaction" value="neutral">
+                    <label for="neutral">Bình thường</label>
+
+                    <input type="radio" id="dissatisfied" name="satisfaction" value="dissatisfied">
+                    <label for="dissatisfied">Không hài lòng</label>
+                </div>
+            </div>
+
+            <!-- Câu hỏi 2: Checkbox -->
+            <div class="question-group">
+                <label for="features">Những tính năng bạn sử dụng trong sản phẩm này?</label>
+                <div class="options">
+                    <input type="checkbox" id="feature1" name="features" value="feature1">
+                    <label for="feature1">Tính năng 1</label>
+
+                    <input type="checkbox" id="feature2" name="features" value="feature2">
+                    <label for="feature2">Tính năng 2</label>
+
+                    <input type="checkbox" id="feature3" name="features" value="feature3">
+                    <label for="feature3">Tính năng 3</label>
+
+                    <input type="checkbox" id="feature4" name="features" value="feature4">
+                    <label for="feature4">Tính năng 4</label>
+                </div>
+            </div>
+
+            <!-- Câu hỏi 3: Textarea -->
+            <div class="question-group">
+                <label for="comments">Ý kiến đóng góp của bạn</label>
+                <textarea id="comments" name="comments" rows="4" placeholder="Nhập ý kiến của bạn"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Gửi Khảo Sát</button>
+        </form>
+    </div>
+</body>
+
+</html>
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .survey-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 600px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .question-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .options input {
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .options label {
+            font-size: 1em;
+            margin-right: 20px;
+        }
+        
+        textarea {
+            width: 100%;
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        textarea:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+            outline: none;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.1em;
+            color: white;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #45a049;
+        }

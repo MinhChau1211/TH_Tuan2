@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ảnh và Mô Tả</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <figure class="image-box">
+        <img src="https://hoanghamobile.com/tin-tuc/wp-content/uploads/2023/07/anh-phong-canh-dep-24.jpg" alt="Cảnh đẹp thiên nhiên">
+        <figcaption>Cảnh đẹp thiên nhiên vào buổi chiều hoàng hôn 🌄</figcaption>
+    </figure>
+</body>
+
+</html>
+
+<head>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .image-box {
+            text-align: center;
+        }
+        
+        .image-box img {
+            width: 300px;
+            border-radius: 15px;
+            /* Bo góc */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            /* Tạo bóng */
+            transition: transform 0.3s;
+        }
+        
+        .image-box img:hover {
+            transform: scale(1.03);
+            /* Nhẹ nhàng phóng to khi hover */
+        }
+        
+        .image-box figcaption {
+            margin-top: 12px;
+            font-size: 16px;
+            color: #333;
+        }

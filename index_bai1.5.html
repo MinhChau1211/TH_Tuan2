@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Điều Hướng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="menu">
+        <a href="index.html">Trang chủ</a>
+        <a href="gioithieu.html">Giới thiệu</a>
+        <a href="lienhe.html">Liên hệ</a>
+        <a href="dangky.html">Đăng ký</a>
+    </nav>
+</body>
+
+</html>
+
+<head>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+        /* Menu canh giữa */
+        
+        .menu {
+            display: flex;
+            justify-content: center;
+            /* Canh giữa theo chiều ngang */
+            background-color: #333;
+            padding: 15px 0;
+        }
+        /* Định dạng các liên kết */
+        
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 16px;
+            padding: 8px 12px;
+            transition: color 0.3s, text-decoration 0.3s;
+        }
+        /* Hover đổi màu chữ */
+        
+        .menu a:hover {
+            color: #ffd700;
+        }
+        /* Active (trang đang chọn) */
+        
+        .menu a:active {
+            text-decoration: underline;
+        }
